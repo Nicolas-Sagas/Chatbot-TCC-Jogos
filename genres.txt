@@ -1,0 +1,25 @@
+--- LISTA DE GENRES ---
+
+ID: 31    | Nome: Adventure
+ID: 33    | Nome: Arcade
+ID: 35    | Nome: Card & Board Game
+ID: 4     | Nome: Fighting
+ID: 25    | Nome: Hack and slash/Beat 'em up
+ID: 32    | Nome: Indie
+ID: 36    | Nome: MOBA
+ID: 7     | Nome: Music
+ID: 30    | Nome: Pinball
+ID: 8     | Nome: Platform
+ID: 2     | Nome: Point-and-click
+ID: 9     | Nome: Puzzle
+ID: 26    | Nome: Quiz/Trivia
+ID: 10    | Nome: Racing
+ID: 11    | Nome: Real Time Strategy (RTS)
+ID: 12    | Nome: Role-playing (RPG)
+ID: 5     | Nome: Shooter
+ID: 13    | Nome: Simulator
+ID: 14    | Nome: Sport
+ID: 15    | Nome: Strategy
+ID: 24    | Nome: Tactical
+ID: 16    | Nome: Turn-based strategy (TBS)
+ID: 34    | Nome: Visual Novel

@@ -1,0 +1,18 @@
+# Arquivos de ambiente e chaves (JAMAIS SUBA ISSO)
+.env
+.env.local
+
+# Pastas de compilação do PyInstaller (Não suba o .exe gerado)
+build/
+dist/
+*.spec
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Banco de dados (Geralmente não se sobe o banco com dados reais)
+*.db
+
+# Logs
+*.log

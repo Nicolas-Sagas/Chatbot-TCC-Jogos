@@ -1,0 +1,24 @@
+--- LISTA DE THEMES ---
+
+ID: 41    | Nome: 4X (explore, expand, exploit, and exterminate)
+ID: 1     | Nome: Action
+ID: 28    | Nome: Business
+ID: 27    | Nome: Comedy
+ID: 31    | Nome: Drama
+ID: 34    | Nome: Educational
+ID: 42    | Nome: Erotic
+ID: 17    | Nome: Fantasy
+ID: 22    | Nome: Historical
+ID: 19    | Nome: Horror
+ID: 35    | Nome: Kids
+ID: 43    | Nome: Mystery
+ID: 32    | Nome: Non-fiction
+ID: 38    | Nome: Open world
+ID: 40    | Nome: Party
+ID: 44    | Nome: Romance
+ID: 33    | Nome: Sandbox
+ID: 18    | Nome: Science fiction
+ID: 23    | Nome: Stealth
+ID: 21    | Nome: Survival
+ID: 20    | Nome: Thriller
+ID: 39    | Nome: Warfare
